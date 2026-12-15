@@ -1,0 +1,10 @@
+{
+  "description": "Explore Sokuhle Construction’s roofing, home building, renovation, and housing services in KwaMhlanga, request a quote, and connect by phone or WhatsApp.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
